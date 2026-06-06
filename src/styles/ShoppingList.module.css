@@ -1,0 +1,28 @@
+.shoppingLayout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 22px;
+  align-items: start;
+}
+
+.groupGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.sidePanel {
+  position: sticky;
+  top: 92px;
+}
+
+@media (max-width: 980px) {
+  .shoppingLayout,
+  .groupGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .sidePanel {
+    position: static;
+  }
+}
